@@ -1,0 +1,80 @@
+[2026-09-16T15:56:23.618Z][INFO] Command-line: 'C:\\Program Files\\Unity 6000.6.0f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 17072 --ipc-path Unity-Upm-17072 -l 2 --log-file 'C:\\Users\\upper\\OneDrive\\Desktop\\UpperStudios\\The Nighted Guardhouse Projects\\Training 2D/Logs/upm.log'
+[2026-09-16T15:56:23.873Z][INFO] IPC server started (IPC path=Unity-Upm-17072).
+[2026-09-16T15:56:23.873Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-17072.
+[2026-09-16T15:56:37.168Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T15:56:38.383Z][INFO] project:list-packages --> 200 (1215 ms)
+[2026-09-16T15:56:38.584Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-09-16T15:56:38.610Z][INFO] config:project:get-registries --> 200 (26 ms)
+[2026-09-16T15:56:38.727Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T15:56:39.112Z][INFO] project:update-dependencies <-- Request received
+params: {}
+[2026-09-16T15:56:39.282Z][INFO] project:update-dependencies --> 200 (171 ms)
+[2026-09-16T15:56:39.335Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-09-16T15:56:39.437Z][INFO] project:list-packages --> 200 (710 ms)
+[2026-09-16T15:56:40.081Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.78] from registry 'https://packages.unity.com'
+[2026-09-16T15:56:40.662Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.78] from registry 'https://packages.unity.com' (size: 11.4 kB, time: 579ms)
+[2026-09-16T15:58:25.686Z][WARN] Requested version [3.0.2] for package [com.unity.nuget.newtonsoft-json] overridden by minimum version [3.2.2].
+[2026-09-16T15:58:25.687Z][WARN] Requested version [1.0.3] for package [com.unity.settings-manager] overridden by minimum version [2.1.1].
+[2026-09-16T15:58:25.687Z][WARN] Requested version [4.9.3] for package [com.unity.searcher] overridden by minimum version [4.9.5].
+[2026-09-16T15:58:25.692Z][INFO] project:resolve-packages --> 200 (106357 ms)
+[2026-09-16T16:00:47.232Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:00:47.473Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:00:48.596Z][INFO] project:list-packages --> 200 (1364 ms)
+[2026-09-16T16:00:48.778Z][INFO] project:list-packages --> 200 (1305 ms)
+[2026-09-16T16:00:50.885Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:00:51.385Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-09-16T16:00:51.546Z][INFO] config:project:get-registries --> 200 (161 ms)
+[2026-09-16T16:00:51.703Z][INFO] project:list-packages --> 200 (818 ms)
+[2026-09-16T16:02:32.019Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:02:32.836Z][INFO] project:list-packages --> 200 (817 ms)
+[2026-09-16T16:02:38.720Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:02:39.542Z][INFO] project:list-packages --> 200 (822 ms)
+[2026-09-16T16:02:49.091Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:02:49.257Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:02:50.249Z][INFO] project:list-packages --> 200 (1158 ms)
+[2026-09-16T16:02:50.401Z][INFO] project:list-packages --> 200 (1144 ms)
+[2026-09-16T16:02:51.164Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:02:51.610Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-09-16T16:02:51.628Z][INFO] config:project:get-registries --> 200 (18 ms)
+[2026-09-16T16:02:51.926Z][INFO] project:list-packages --> 200 (763 ms)
+[2026-09-16T16:03:13.588Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:03:13.638Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:03:14.541Z][INFO] project:list-packages --> 200 (903 ms)
+[2026-09-16T16:03:17.623Z][INFO] project:list-packages --> 200 (4035 ms)
+[2026-09-16T16:17:07.938Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-09-16T16:17:12.061Z][WARN] Requested version [3.0.2] for package [com.unity.nuget.newtonsoft-json] overridden by minimum version [3.2.2].
+[2026-09-16T16:17:12.061Z][WARN] Requested version [1.0.3] for package [com.unity.settings-manager] overridden by minimum version [2.1.1].
+[2026-09-16T16:17:12.062Z][WARN] Requested version [4.9.3] for package [com.unity.searcher] overridden by minimum version [4.9.5].
+[2026-09-16T16:17:12.066Z][INFO] project:resolve-packages --> 200 (4128 ms)
+[2026-09-16T16:17:12.307Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-09-16T16:17:12.322Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:17:12.399Z][INFO] config:project:get-registries --> 200 (92 ms)
+[2026-09-16T16:17:13.110Z][INFO] project:list-packages --> 200 (788 ms)
+[2026-09-16T16:18:50.047Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:18:52.187Z][INFO] project:list-packages --> 200 (2141 ms)
+[2026-09-16T16:18:53.844Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-09-16T16:18:54.405Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-09-16T16:18:54.429Z][INFO] config:project:get-registries --> 200 (24 ms)
+[2026-09-16T16:18:54.848Z][INFO] project:list-packages --> 200 (1004 ms)

@@ -1,0 +1,48 @@
+
+Server arguments:
+  --memory-size 1073741824
+  --shared-postfix bb0510f7c8e21f2aaf05b786660e0ccc
+  --working-directory Library/DataStore
+  --silent-console
+  --shutdown-grace 0
+  --client-process-check 0
+  --uds-log-file C:/Users/upper/OneDrive/Desktop/UpperStudios/The Nighted Guardhouse Projects/Training 2D/Logs/UDS-Service.log
+  --debug-log 2
+  -name
+  Unity.DataStore
+
+Initialising UDS system complete:
+  - System type: Service
+  - Resource namespace: bb0510f7c8e21f2aaf05b786660e0ccc
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+Starting Unity Data Store Application
+[Error] Failed to free block of size 8748 - size delta was 44!
+0x00007ff79af7ac75 (Unity.DataStore) uds_wait_handle_complete
+0x00007ff79af3f835 (Unity.DataStore) uds_cleanup
+0x00007ff79af68578 (Unity.DataStore) uds_wait_handle_complete
+0x00007ff79af5995b (Unity.DataStore) udebug_set_file_logging_level
+0x00007ff79af41e4a (Unity.DataStore) uds_cleanup
+0x00007ff79af125f4 (Unity.DataStore) 
+0x00007ff79af3207a (Unity.DataStore) uds_cleanup
+0x00007ff79af761d8 (Unity.DataStore) uds_wait_handle_complete
+0x00007ffcffdd257d (KERNEL32) BaseThreadInitThunk
+0x00007ffd00e8af08 (ntdll) RtlUserThreadStart
+
+[Error] Failed to free block of size 4249 - size delta was 47!
+0x00007ff79af7ac75 (Unity.DataStore) uds_wait_handle_complete
+0x00007ff79af3f835 (Unity.DataStore) uds_cleanup
+0x00007ff79af68578 (Unity.DataStore) uds_wait_handle_complete
+0x00007ff79af5995b (Unity.DataStore) udebug_set_file_logging_level
+0x00007ff79af41e4a (Unity.DataStore) uds_cleanup
+0x00007ff79af125f4 (Unity.DataStore) 
+0x00007ff79af3207a (Unity.DataStore) uds_cleanup
+0x00007ff79af761d8 (Unity.DataStore) uds_wait_handle_complete
+0x00007ffcffdd257d (KERNEL32) BaseThreadInitThunk
+0x00007ffd00e8af08 (ntdll) RtlUserThreadStart
+
+Unity Data Store Application Complete
+[Warning] Shutting down service while there are still connected clients, client count = 3
+Shut down UDS service system complete
